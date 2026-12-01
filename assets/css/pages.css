@@ -1,3 +1,59 @@
+@font-face {
+  font-family: "Gotham";
+  src: url("../fonts/Gotham-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Gotham";
+  src: url("../fonts/Gotham-Book.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Gotham";
+  src: url("../fonts/Gotham-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Gotham";
+  src: url("../fonts/Gotham-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Gotham";
+  src: url("../fonts/Gotham-LightItalic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Gotham";
+  src: url("../fonts/Gotham-BookItalic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Gotham";
+  src: url("../fonts/Gotham-MediumItalic.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Gotham";
+  src: url("../fonts/Gotham-BoldItalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+}
+
 /* 	Begin Modified Meyer Reset */
 html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre,
 a, abbr, acronym, address, big, cite, code, del, dfn, em, img, ins, kbd, q, s, samp,
@@ -454,6 +510,11 @@ body, #container-wrap { background:#e1e6e7; }
 	.paper-vertical, .paper-horizontal { padding:0; }
 }
 
+@font-face {
+	font-family:FF-MinionPro-Regular;
+	src:url("../fonts/MinionPro-Regular.otf");
+}
+
 @keyframes entrada-direita-50523 {
 	0% {transform:translate(0px,0px);}
 	100% {transform:translate(-200px,0px);}
@@ -470,7 +531,7 @@ body, #container-wrap { background:#e1e6e7; }
 #item50567 {
 	width:500px !important;
 	left:50px !important;
-	top:230px !important;
+	top:210px !important;
 	min-height:31px !important;
 }
 
@@ -490,7 +551,7 @@ body, #container-wrap { background:#e1e6e7; }
 #item50577 {
 	width:500px !important;
 	left:50px !important;
-	top:273px !important;
+	top:253px !important;
 	min-height:158px !important;
 }
 
@@ -511,7 +572,7 @@ body, #container-wrap { background:#e1e6e7; }
 	width:145px !important;
 	height:92px !important;
 	left:50px !important;
-	top:90px !important;
+	top:40px !important;
 }
 
 #item69261 {
@@ -545,11 +606,11 @@ body, #container-wrap { background:#e1e6e7; }
 	top:955px !important;
 }
 
-#item50612 {
-	width:115px !important;
-	height:140px !important;
-	left:20px !important;
-	top:675px !important;
+#item72314 {
+	width:100px !important;
+	height:64px !important;
+	left:28px !important;
+	top:665px !important;
 }
 
 #item55792 {
@@ -626,13 +687,6 @@ body, #container-wrap { background:#e1e6e7; }
 	top:85px !important;
 }
 
-#item51001 {
-	width:115px !important;
-	height:140px !important;
-	left:20px !important;
-	top:675px !important;
-}
-
 #item69399 {
 	width:400px !important;
 	left:50px !important;
@@ -647,35 +701,42 @@ body, #container-wrap { background:#e1e6e7; }
 	min-height:60px !important;
 }
 
-#item71312 {
-	width:70px !important;
-	height:60px !important;
-}
-
-#item71309 {
-	width:70px !important;
-	height:60px !important;
-	left:390px !important;
-	top:955px !important;
-}
-
-#item71286 {
+#item72819 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
 	min-height:20px !important;
 }
 
-#item71276 {
+#item72798 {
 	width:70px !important;
 	height:60px !important;
 }
 
-#item71272 {
+#item72795 {
 	width:70px !important;
 	height:60px !important;
 	left:140px !important;
 	top:955px !important;
+}
+
+#item72776 {
+	width:70px !important;
+	height:60px !important;
+}
+
+#item72773 {
+	width:70px !important;
+	height:60px !important;
+	left:390px !important;
+	top:955px !important;
+}
+
+#item72765 {
+	width:85px !important;
+	height:55px !important;
+	left:453px !important;
+	top:18px !important;
 }
 
 #item51734 {
@@ -720,7 +781,14 @@ body, #container-wrap { background:#e1e6e7; }
 	top:955px !important;
 }
 
-#item73170 {
+#item72300 {
+	width:85px !important;
+	height:55px !important;
+	left:453px !important;
+	top:18px !important;
+}
+
+#item74020 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -736,6 +804,7 @@ body, #container-wrap { background:#e1e6e7; }
 
 #item69473 {
 	width:350px !important;
+	min-height:994px !important;
 	padding:10px 30px 0px 0px;
 }
 
@@ -751,13 +820,6 @@ body, #container-wrap { background:#e1e6e7; }
 	height:50px !important;
 	left:340px !important;
 	top:370px !important;
-}
-
-#item51261 {
-	width:115px !important;
-	height:140px !important;
-	left:20px !important;
-	top:675px !important;
 }
 
 #item69527 {
@@ -805,7 +867,14 @@ body, #container-wrap { background:#e1e6e7; }
 	top:955px !important;
 }
 
-#item73147 {
+#item72844 {
+	width:85px !important;
+	height:55px !important;
+	left:453px !important;
+	top:18px !important;
+}
+
+#item73997 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -832,13 +901,6 @@ body, #container-wrap { background:#e1e6e7; }
 	height:50px !important;
 	left:340px !important;
 	top:370px !important;
-}
-
-#item51557 {
-	width:115px !important;
-	height:140px !important;
-	left:20px !important;
-	top:675px !important;
 }
 
 #item69575 {
@@ -886,20 +948,27 @@ body, #container-wrap { background:#e1e6e7; }
 	top:955px !important;
 }
 
+#item72847 {
+	width:85px !important;
+	height:55px !important;
+	left:453px !important;
+	top:18px !important;
+}
+
 #item51697 {
-	width:460px !important;
-	height:430px !important;
-	left:120px !important;
-	top:500px !important;
+	width:400px !important;
+	height:410px !important;
+	left:150px !important;
+	top:510px !important;
 }
 
 #item51698 {
-	width:460px !important;
+	width:400px !important;
 	min-height:320px !important;
 	padding:0px 30px 0px 0px;
 }
 
-#item73124 {
+#item73973 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -932,7 +1001,14 @@ body, #container-wrap { background:#e1e6e7; }
 	top:955px !important;
 }
 
-#item73101 {
+#item72303 {
+	width:85px !important;
+	height:55px !important;
+	left:453px !important;
+	top:18px !important;
+}
+
+#item73950 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -966,7 +1042,7 @@ body, #container-wrap { background:#e1e6e7; }
 	padding:0px 30px 0px 0px;
 }
 
-#item73078 {
+#item73926 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -998,13 +1074,6 @@ body, #container-wrap { background:#e1e6e7; }
 	width:500px !important;
 	min-height:700px !important;
 	padding:0px 30px 0px 0px;
-}
-
-#item52586 {
-	width:115px !important;
-	height:140px !important;
-	left:20px !important;
-	top:675px !important;
 }
 
 #item69727 {
@@ -1052,7 +1121,14 @@ body, #container-wrap { background:#e1e6e7; }
 	top:955px !important;
 }
 
-#item73055 {
+#item72850 {
+	width:85px !important;
+	height:55px !important;
+	left:453px !important;
+	top:18px !important;
+}
+
+#item73903 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1078,13 +1154,6 @@ body, #container-wrap { background:#e1e6e7; }
 	height:50px !important;
 	left:340px !important;
 	top:370px !important;
-}
-
-#item73032 {
-	width:180px !important;
-	left:210px !important;
-	top:978px !important;
-	min-height:20px !important;
 }
 
 #item52916 {
@@ -1113,7 +1182,31 @@ body, #container-wrap { background:#e1e6e7; }
 	padding:0px 30px 0px 0px;
 }
 
-#item73009 {
+#item72126 {
+	width:70px !important;
+	height:60px !important;
+}
+
+#item72123 {
+	width:70px !important;
+	height:60px !important;
+	left:390px !important;
+	top:955px !important;
+}
+
+#item72108 {
+	width:70px !important;
+	height:60px !important;
+}
+
+#item72105 {
+	width:70px !important;
+	height:60px !important;
+	left:140px !important;
+	top:955px !important;
+}
+
+#item72082 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1135,22 +1228,46 @@ body, #container-wrap { background:#e1e6e7; }
 }
 
 #item69934 {
-	width:520px !important;
+	width:500px !important;
 	height:305px !important;
 	left:50px !important;
 	top:210px !important;
 }
 
 #item69935 {
-	width:530px !important;
+	width:500px !important;
 	padding:0px 30px 0px 0px;
 }
 
-#item56502 {
-	width:115px !important;
-	height:140px !important;
-	left:20px !important;
-	top:675px !important;
+#item72185 {
+	width:70px !important;
+	height:60px !important;
+}
+
+#item72182 {
+	width:70px !important;
+	height:60px !important;
+	left:140px !important;
+	top:955px !important;
+}
+
+#item72170 {
+	width:70px !important;
+	height:60px !important;
+}
+
+#item72167 {
+	width:70px !important;
+	height:60px !important;
+	left:390px !important;
+	top:955px !important;
+}
+
+#item72142 {
+	width:180px !important;
+	left:210px !important;
+	top:978px !important;
+	min-height:20px !important;
 }
 
 #item69961 {
@@ -1198,6 +1315,13 @@ body, #container-wrap { background:#e1e6e7; }
 	top:955px !important;
 }
 
+#item72853 {
+	width:85px !important;
+	height:55px !important;
+	left:453px !important;
+	top:18px !important;
+}
+
 #item56563 {
 	width:400px !important;
 	height:320px !important;
@@ -1211,7 +1335,7 @@ body, #container-wrap { background:#e1e6e7; }
 	padding:10px 0px 0px 0px;
 }
 
-#item72986 {
+#item73880 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1244,7 +1368,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72963 {
+#item73857 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1273,7 +1397,7 @@ body, #container-wrap { background:#e1e6e7; }
 
 #item54176 {
 	width:500px !important;
-	min-height:1461px !important;
+	min-height:1453px !important;
 	padding:0px 30px 0px 0px;
 }
 
@@ -1283,7 +1407,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72940 {
+#item73834 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1328,7 +1452,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72916 {
+#item73811 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1367,7 +1491,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72893 {
+#item73788 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1400,11 +1524,11 @@ body, #container-wrap { background:#e1e6e7; }
 	top:80px !important;
 }
 
-#item53549 {
-	width:115px !important;
-	height:140px !important;
-	left:20px !important;
-	top:675px !important;
+#item73765 {
+	width:180px !important;
+	left:210px !important;
+	top:978px !important;
+	min-height:20px !important;
 }
 
 #item70058 {
@@ -1452,19 +1576,27 @@ body, #container-wrap { background:#e1e6e7; }
 	top:955px !important;
 }
 
+#item72863 {
+	width:85px !important;
+	height:55px !important;
+	left:453px !important;
+	top:18px !important;
+}
+
 #item53632 {
 	width:400px !important;
-	height:490px !important;
+	height:320px !important;
 	left:150px !important;
-	top:440px !important;
+	top:590px !important;
 }
 
 #item53633 {
 	width:400px !important;
+	min-height:642px !important;
 	padding:10px 30px 0px 0px;
 }
 
-#item72869 {
+#item73742 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1497,7 +1629,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72846 {
+#item73719 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1536,7 +1668,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72823 {
+#item73695 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1581,7 +1713,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72800 {
+#item73672 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1620,7 +1752,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72777 {
+#item73648 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1665,7 +1797,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72754 {
+#item73625 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1704,7 +1836,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72731 {
+#item73602 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1749,7 +1881,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72708 {
+#item73579 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1788,7 +1920,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72685 {
+#item73556 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1833,7 +1965,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72662 {
+#item73533 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1872,7 +2004,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72638 {
+#item73510 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1903,13 +2035,6 @@ body, #container-wrap { background:#e1e6e7; }
 	height:50px !important;
 	left:120px !important;
 	top:80px !important;
-}
-
-#item59997 {
-	width:115px !important;
-	height:140px !important;
-	left:20px !important;
-	top:675px !important;
 }
 
 #item70205 {
@@ -1957,19 +2082,27 @@ body, #container-wrap { background:#e1e6e7; }
 	top:955px !important;
 }
 
+#item72866 {
+	width:85px !important;
+	height:55px !important;
+	left:453px !important;
+	top:18px !important;
+}
+
 #item60053 {
 	width:400px !important;
-	height:440px !important;
+	height:420px !important;
 	left:150px !important;
-	top:460px !important;
+	top:490px !important;
 }
 
 #item60054 {
 	width:400px !important;
+	min-height:474px !important;
 	padding:10px 0px 0px 0px;
 }
 
-#item72614 {
+#item73487 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2003,7 +2136,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72591 {
+#item73464 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2049,7 +2182,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72568 {
+#item73441 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2094,7 +2227,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72545 {
+#item73418 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2133,7 +2266,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72522 {
+#item73394 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2178,7 +2311,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72499 {
+#item73371 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2217,7 +2350,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72476 {
+#item73348 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2262,7 +2395,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72453 {
+#item73325 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2301,7 +2434,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72430 {
+#item73302 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2361,13 +2494,6 @@ body, #container-wrap { background:#e1e6e7; }
 	min-height:159px !important;
 }
 
-#item62781 {
-	width:115px !important;
-	height:140px !important;
-	left:20px !important;
-	top:675px !important;
-}
-
 #item69352 {
 	width:350px !important;
 	left:100px !important;
@@ -2413,6 +2539,13 @@ body, #container-wrap { background:#e1e6e7; }
 	top:955px !important;
 }
 
+#item72870 {
+	width:85px !important;
+	height:55px !important;
+	left:453px !important;
+	top:18px !important;
+}
+
 #item62840 {
 	width:400px !important;
 	height:320px !important;
@@ -2426,7 +2559,7 @@ body, #container-wrap { background:#e1e6e7; }
 	padding:10px 0px 0px 0px;
 }
 
-#item72407 {
+#item73279 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2459,7 +2592,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72384 {
+#item73255 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2498,7 +2631,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72361 {
+#item73232 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2529,13 +2662,6 @@ body, #container-wrap { background:#e1e6e7; }
 	height:50px !important;
 	left:120px !important;
 	top:80px !important;
-}
-
-#item63635 {
-	width:115px !important;
-	height:140px !important;
-	left:20px !important;
-	top:675px !important;
 }
 
 #item70390 {
@@ -2583,11 +2709,18 @@ body, #container-wrap { background:#e1e6e7; }
 	top:955px !important;
 }
 
+#item72875 {
+	width:85px !important;
+	height:55px !important;
+	left:453px !important;
+	top:18px !important;
+}
+
 #item63690 {
 	width:400px !important;
 	height:390px !important;
 	left:150px !important;
-	top:520px !important;
+	top:500px !important;
 }
 
 #item63691 {
@@ -2596,7 +2729,7 @@ body, #container-wrap { background:#e1e6e7; }
 	padding:10px 0px 0px 0px;
 }
 
-#item72337 {
+#item73209 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2624,7 +2757,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72314 {
+#item73186 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2670,7 +2803,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72291 {
+#item73163 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2709,7 +2842,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72268 {
+#item73140 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2770,7 +2903,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72245 {
+#item73117 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2809,7 +2942,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72222 {
+#item73093 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2842,47 +2975,35 @@ body, #container-wrap { background:#e1e6e7; }
 	padding:0px 30px 0px 0px;
 }
 
-#item53485 {
-	width:80px !important;
-	height:80px !important;
+#item72921 {
+	width:85px !important;
+	height:55px !important;
+	left:453px !important;
+	top:18px !important;
 }
 
-#item53482 {
-	width:80px !important;
-	height:80px !important;
-	left:455px !important;
-	top:85px !important;
-}
-
-#item53491 {
+#item72435 {
 	width:70px !important;
 	height:60px !important;
 }
 
-#item53488 {
-	width:70px !important;
-	height:60px !important;
-	left:390px !important;
-	top:955px !important;
-}
-
-#item53497 {
-	width:70px !important;
-	height:60px !important;
-}
-
-#item53494 {
+#item72432 {
 	width:70px !important;
 	height:60px !important;
 	left:140px !important;
 	top:955px !important;
 }
 
-#item66943 {
-	width:115px !important;
-	height:140px !important;
-	left:20px !important;
-	top:675px !important;
+#item72414 {
+	width:70px !important;
+	height:60px !important;
+}
+
+#item72411 {
+	width:70px !important;
+	height:60px !important;
+	left:390px !important;
+	top:955px !important;
 }
 
 #item70537 {
@@ -2930,6 +3051,13 @@ body, #container-wrap { background:#e1e6e7; }
 	top:955px !important;
 }
 
+#item72878 {
+	width:85px !important;
+	height:55px !important;
+	left:453px !important;
+	top:18px !important;
+}
+
 #item67005 {
 	width:400px !important;
 	height:320px !important;
@@ -2943,18 +3071,7 @@ body, #container-wrap { background:#e1e6e7; }
 	padding:10px 0px 0px 0px;
 }
 
-#item67006 {position: relative;}
-#item67006::before {
-    content: "";
-    position: absolute;
-    left: 20px; /* centro do círculo*/
-    top: 30px;
-    bottom: 60px;
-    width: 2px;
-    background: var(--fundo);
-}
-
-#item72198 {
+#item73070 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2987,7 +3104,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72175 {
+#item73047 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -3026,7 +3143,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72152 {
+#item73024 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -3065,7 +3182,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item72129 {
+#item73001 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -3098,7 +3215,7 @@ body, #container-wrap { background:#e1e6e7; }
 	padding:0px 30px 0px 0px;
 }
 
-#item72106 {
+#item72977 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -3128,13 +3245,6 @@ body, #container-wrap { background:#e1e6e7; }
 	height:50px !important;
 	left:120px !important;
 	top:80px !important;
-}
-
-#item68377 {
-	width:115px !important;
-	height:140px !important;
-	left:20px !important;
-	top:675px !important;
 }
 
 #item71065 {
@@ -3182,11 +3292,18 @@ body, #container-wrap { background:#e1e6e7; }
 	top:955px !important;
 }
 
+#item72933 {
+	width:85px !important;
+	height:55px !important;
+	left:453px !important;
+	top:18px !important;
+}
+
 #item68427 {
 	width:400px !important;
-	height:400px !important;
+	height:390px !important;
 	left:150px !important;
-	top:500px !important;
+	top:520px !important;
 }
 
 #item68428 {
@@ -3195,7 +3312,7 @@ body, #container-wrap { background:#e1e6e7; }
 	padding:10px 30px 0px 0px;
 }
 
-#item72083 {
+#item72954 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -3220,6 +3337,13 @@ body, #container-wrap { background:#e1e6e7; }
 	width:600px !important;
 	height:1065px !important;
 	background:#e1e6e7;
+}
+
+#item72936 {
+	width:85px !important;
+	height:55px !important;
+	left:453px !important;
+	top:18px !important;
 }
 
 #item68699 {
@@ -3248,33 +3372,34 @@ body, #container-wrap { background:#e1e6e7; }
 
 h1.capa-titulo {
 	font-weight:bold;
-	font-family:Inter;
+	font-family: Gotham, Montserrat, sans-serif;
 	font-size:50px;
 	line-height:55px;
 	color:#ffffff;
-	letter-spacing:0.035em;
 	text-align:left;
 }
 
 h2.capa-foguete {
 	font-weight:bold;
-	font-family:Inter;
+	font-family: Gotham, Montserrat, sans-serif;
 	font-size:32px;
 	line-height:32px;
 	color:#f4c126;
-	letter-spacing:0.250em;
+	letter-spacing:0.200em;
 	text-align:left;
 }
 
 p.sumario-titulo {
-	font-family:Inter;
-	font-size:16px;
+	font-family: Gotham, Montserrat, sans-serif;
+	font-size:15px;
 	line-height:32px;
 	color:#ffffff;
+	margin-bottom:20px;
 	text-align:left;
 }
+
 p.sumario-menor {
-	font-family:Inter;
+	font-family: Gotham, Montserrat, sans-serif;
 	font-size:16px;
 	line-height:22px;
 	color:#395C62;
@@ -3282,9 +3407,10 @@ p.sumario-menor {
 	text-align:left;
 }
 
+
 p.sumario-capitulo {
-	font-weight:bold;
-	font-family:Inter;
+	font-weight:700;
+	font-family: Gotham, Montserrat, sans-serif;
 	font-size:14px;
 	line-height:25px;
 	color:#ffffff;
@@ -3294,7 +3420,7 @@ p.sumario-capitulo {
 
 p.sumario-foguete-lateral {
 	font-weight:bold;
-	font-family:Inter;
+	font-family: Gotham, Montserrat, sans-serif;
 	font-size:35px;
 	line-height:35px;
 	color:#385b60;
@@ -3303,9 +3429,9 @@ p.sumario-foguete-lateral {
 }
 
 p.sumario-foguete {
-	font-weight:100;
-	font-family:Inter;
-	font-size:65px;
+	font-weight:300;
+	font-family: Gotham, Montserrat, sans-serif;
+	font-size:60px;
 	line-height:32px;
 	color:#f4c126;
 	text-align:left;
@@ -3314,7 +3440,7 @@ p.sumario-foguete {
 p.cabecalho-num-menor {
 	font-weight:bold;
 	font-style:italic;
-	font-family:Inter;
+	font-family: Gotham, Montserrat, sans-serif;
 	font-size:40px;
 	line-height:60px;
 	color:#385b60;
@@ -3324,7 +3450,7 @@ p.cabecalho-num-menor {
 p.cabecalho-num {
 	font-weight:bold;
 	font-style:italic;
-	font-family:Inter;
+	font-family: Gotham, Montserrat, sans-serif;
 	font-size:60px;
 	line-height:60px;
 	color:#9badaf;
@@ -3334,7 +3460,7 @@ p.cabecalho-num {
 p.capitulo-num {
 	font-weight:bold;
 	font-style:italic;
-	font-family:Inter;
+	font-family: Gotham, Montserrat, sans-serif;
 	font-size:255px;
 	line-height:32px;
 	color:#385b60;
@@ -3344,7 +3470,7 @@ p.capitulo-num {
 
 p.capitulo-titulo {
 	font-weight:bold;
-	font-family:Inter;
+	font-family: Gotham, Montserrat, sans-serif;
 	font-size:28px;
 	line-height:32px;
 	color:#385b60;
@@ -3353,12 +3479,12 @@ p.capitulo-titulo {
 }
 
 ul.bullet > li {
-	font-family:Inter;
-	font-size:22px;
-	line-height:32px;
+	font-family: Gotham, Montserrat, sans-serif;
+	font-size:20px;
+	line-height:30px;
 	color:#283537;
 	padding-left:25px;
-	margin-bottom:5px;
+	margin-bottom:10px;
 	text-align:left;
 }
 ul.bullet > li::before {
@@ -3372,8 +3498,8 @@ ul.bullet > li::before {
 }
 
 p.cabecalho-menor {
-	font-weight:bold;
-	font-family:Inter;
+	font-weight:700;
+	font-family: Gotham, Montserrat, sans-serif;
 	font-size:20px;
 	line-height:24px;
 	color:#385b60;
@@ -3381,7 +3507,7 @@ p.cabecalho-menor {
 }
 
 p.cabecalho {
-	font-family:Inter;
+	font-family: Gotham, Montserrat, sans-serif;
 	font-size:20px;
 	line-height:22px;
 	color:#9badaf;
@@ -3389,8 +3515,8 @@ p.cabecalho {
 }
 
 p.topico {
-	font-weight:bold;
-	font-family:Inter;
+	font-weight:700;
+	font-family: Gotham, Montserrat, sans-serif;
 	font-size:16px;
 	line-height:30px;
 	color:#385b60;
@@ -3402,8 +3528,8 @@ p.topico {
 }
 
 p.topico2 {
-	font-weight:bold;
-	font-family:Inter;
+	font-weight:700;
+	font-family: Gotham, Montserrat, sans-serif;
 	font-size:16px;
 	line-height:30px;
 	color:#385b60;
@@ -3415,18 +3541,18 @@ p.topico2 {
 }
 
 p.observa {
-	font-weight:600;
+	font-weight:bold;
 	font-style:italic;
-	font-family:Inter;
-	font-size:18px;
-	line-height:22px;
+	font-family: Gotham, Montserrat, sans-serif;
+	font-size:16px;
+	line-height:20px;
 	color:#385b60;
 	margin-bottom:10px;
 	text-align:left;
 }
 
 p.txt-end {
-	font-family:Inter;
+	font-family: Gotham, Montserrat, sans-serif;
 	font-size:22px;
 	line-height:32px;
 	color:#283537;
@@ -3435,7 +3561,7 @@ p.txt-end {
 
 p.num-pag {
 	font-weight:bold;
-	font-family:Inter;
+	font-family: Gotham, Montserrat, sans-serif;
 	font-size:20px;
 	line-height:18px;
 	color:#385b60;
@@ -3445,18 +3571,18 @@ p.num-pag {
 p.subtitulo-num {
 	font-weight:bold;
 	font-style:italic;
-	font-family:Inter;
+	font-family: Gotham, Montserrat, sans-serif;
 	font-size:22px;
 	line-height:25px;
 	color:#385b60;
-	margin-top:40px;
+	margin-top:20px;
 	text-align:left;
 }
 
 p.subtitulo {
 	font-weight:500;
 	font-style:italic;
-	font-family:Inter;
+	font-family: Gotham, Montserrat, sans-serif;
 	font-size:25px;
 	line-height:30px;
 	color:#385b60;
@@ -3465,8 +3591,8 @@ p.subtitulo {
 }
 
 p.btn {
-	font-weight:600;
-	font-family:Inter;
+	font-weight:500;
+	font-family: Gotham, Montserrat, sans-serif;
 	font-size:20px;
 	line-height:32px;
 	letter-spacing: 3px;
@@ -3487,53 +3613,12 @@ p.btn {
     transform: translateY(-3px);
 	color:#f5c226; 
 }
-
 p.txt {
-	font-family:Inter;
+	font-family: Gotham, Montserrat, sans-serif;
 	font-size:22px;
 	line-height:32px;
 	color:#283537;
 	margin-bottom:10px;
-	text-align:left;
-}
-
-p.Basic-Paragraph {
-	font-family:"Minion Pro","Times New Roman", Times, serif;
-	font-size:12px;
-	line-height:14.4px;
-	color:#000;
-	hyphens:auto;
-	-moz-hyphens:auto;
-	-ms-hyphens:auto;
-	-webkit-hyphens:auto;
-	hyphenate-after:2;
-	-ms-hyphenate-after:2;
-	-moz-hyphenate-after:2;
-	-webkit-hyphenate-after:2;
-	hyphenate-before:2;
-	-ms-hyphenate-before:2;
-	-moz-hyphenate-before:2;
-	-webkit-hyphenate-before:2;
-	text-align:left;
-}
-
-p.No-Paragraph-Style {
-	font-family:"Minion Pro","Times New Roman", Times, serif;
-	font-size:12px;
-	line-height:14.4px;
-	color:#000;
-	hyphens:auto;
-	-moz-hyphens:auto;
-	-ms-hyphens:auto;
-	-webkit-hyphens:auto;
-	hyphenate-after:2;
-	-ms-hyphenate-after:2;
-	-moz-hyphenate-after:2;
-	-webkit-hyphenate-after:2;
-	hyphenate-before:2;
-	-ms-hyphenate-before:2;
-	-moz-hyphenate-before:2;
-	-webkit-hyphenate-before:2;
 	text-align:left;
 }
 
@@ -3594,7 +3679,7 @@ span.cor-branco {
 }
 
 span.bullet-num-black {
-	font-weight:900;
+	font-weight:700;
 	color:#385b60;
 }
 
@@ -3605,17 +3690,12 @@ span.None {
 #loadIndicator{display:none;}
 
 @media all and (min-width:600px) {
-	.btn-prev-D,
-	.btn-menu-E,
-	.btn-next-E,
-	.cabecalho-D
-    {display: none}
+	.btn-prev-D,.btn-menu-E,.btn-next-E,.cabecalho-D,.logo-E {display: none}
 }
 
 .box-cabecalho {
 	background: linear-gradient(180deg, rgba(225, 231, 231, 0) 0%, rgba(57, 92, 98, 0.40) 100%) !important;
 }
-
 
 /* SUMÁRIO PRINCIPAL*/  
 :root {
@@ -3653,7 +3733,7 @@ span.None {
     position: absolute;
     left: 20px; /* centro do círculo*/
     top: 14px;
-    bottom: 30px;
+    bottom: 80px;
     width: 2px;
     background: var(--amarelo);
 }
@@ -3663,7 +3743,7 @@ span.None {
     margin: 0 0 25px;
     padding-left: 54px;
     min-height: 36px;
-    font-size: 18px;
+    font-size: 15px;
     font-weight: 500;
     line-height: 36px;       /* itens de 1 linha */
     letter-spacing: .3px;
@@ -3681,10 +3761,6 @@ span.None {
     text-transform: uppercase;
     color: var(--fundo);
 }
-/*
-.sumario-titulo:hover {color: var(--amarelo);}
-.sumario-menor:hover {color: var(--amarelo);}
-*/
 
 .sumario-titulo.tabs {     /* itens de 2 linhas */
     line-height: 1.4;
@@ -3755,6 +3831,7 @@ span.None {
 .sumario-menor:hover .shad-sum-menor {background: var(--hover);font-weight: 800;}
 .sumario-menor:hover .shad-sum-menor > span:first-child {color: var(--texto);font-weight: 800;}
 
+
 /* ===== Accordion ===== */
 .accordion-group {
   width: 100%;
@@ -3782,7 +3859,7 @@ span.None {
   list-style: none;
   transition: background .2s ease;
   font-weight: 800;
-  font-family: Inter, sans-serif;
+  font-family: Gotham, Montserrat, sans-serif;
   font-size: 18px;
   line-height: 25px;
   color: #395C62;
@@ -3811,7 +3888,7 @@ span.None {
 .content-body {
   padding: 10px 20px 20px 20px;
   font-weight: 500;
-  font-family:Inter;
+  font-family: Gotham, Montserrat, sans-serif;
   font-size: 20px;
   line-height: 26px;
   color: #283537;
@@ -3871,6 +3948,17 @@ span.None {
     left: 20px; /* centro do círculo*/
     top: 30px;
     bottom: 20px;
+    width: 2px;
+    background: var(--fundo);
+}
+
+#item67006 {position: relative;}
+#item67006::before {
+    content: "";
+    position: absolute;
+    left: 20px; /* centro do círculo*/
+    top: 30px;
+    bottom: 60px;
     width: 2px;
     background: var(--fundo);
 }

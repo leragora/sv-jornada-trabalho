@@ -53,7 +53,6 @@
   font-weight: 700;
   font-style: italic;
 }
-
 /* 	Begin Modified Meyer Reset */
 html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre,
 a, abbr, acronym, address, big, cite, code, del, dfn, em, img, ins, kbd, q, s, samp,
@@ -253,8 +252,8 @@ p.col-break-before::before {
 .scroll { overflow:auto; }
 .scroll-vert { overflow-y:auto; overflow-x:hidden; }
 .scroll-horiz { overflow-x:auto; overflow-y:hidden; }
-.scroll-vert::-webkit-scrollbar { -webkit-appearance:none; width:6px; border-radius:10px; background-color:rgba(0,0,0,.1);} /*add back scrollbar for webkit*/
-.scroll-vert::-webkit-scrollbar-thumb { border-radius:10px; background-color:#395C62; }
+.scroll-vert::-webkit-scrollbar { -webkit-appearance:none; width:7px; } /*add back scrollbar for webkit*/
+.scroll-vert::-webkit-scrollbar-thumb { border-radius:4px; background-color:rgba(0,0,0,.5); }
 .hidescroll::-webkit-scrollbar { display:none; }
 .hidescroll { -ms-overflow-style:none; overflow:-moz-scrollbars-none;/*old FF*/ }
 .pulltab-left, .pulltab-left > * {
@@ -607,9 +606,9 @@ body, #container-wrap { background:#e1e6e7; }
 }
 
 #item72314 {
-	width:100px !important;
-	height:64px !important;
-	left:28px !important;
+	width:117px !important;
+	height:75px !important;
+	left:19px !important;
 	top:665px !important;
 }
 
@@ -733,9 +732,9 @@ body, #container-wrap { background:#e1e6e7; }
 }
 
 #item72765 {
-	width:85px !important;
-	height:55px !important;
-	left:453px !important;
+	width:101px !important;
+	height:65px !important;
+	left:444px !important;
 	top:18px !important;
 }
 
@@ -782,13 +781,13 @@ body, #container-wrap { background:#e1e6e7; }
 }
 
 #item72300 {
-	width:85px !important;
-	height:55px !important;
-	left:453px !important;
+	width:109px !important;
+	height:70px !important;
+	left:440px !important;
 	top:18px !important;
 }
 
-#item74020 {
+#item74086 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -868,13 +867,13 @@ body, #container-wrap { background:#e1e6e7; }
 }
 
 #item72844 {
-	width:85px !important;
-	height:55px !important;
-	left:453px !important;
+	width:101px !important;
+	height:65px !important;
+	left:444px !important;
 	top:18px !important;
 }
 
-#item73997 {
+#item74063 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -949,17 +948,17 @@ body, #container-wrap { background:#e1e6e7; }
 }
 
 #item72847 {
-	width:85px !important;
-	height:55px !important;
-	left:453px !important;
+	width:101px !important;
+	height:65px !important;
+	left:444px !important;
 	top:18px !important;
 }
 
 #item51697 {
 	width:400px !important;
-	height:410px !important;
+	height:360px !important;
 	left:150px !important;
-	top:510px !important;
+	top:550px !important;
 }
 
 #item51698 {
@@ -968,7 +967,7 @@ body, #container-wrap { background:#e1e6e7; }
 	padding:0px 30px 0px 0px;
 }
 
-#item73973 {
+#item74040 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1002,13 +1001,13 @@ body, #container-wrap { background:#e1e6e7; }
 }
 
 #item72303 {
-	width:85px !important;
-	height:55px !important;
-	left:453px !important;
+	width:101px !important;
+	height:65px !important;
+	left:444px !important;
 	top:18px !important;
 }
 
-#item73950 {
+#item74017 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1042,7 +1041,7 @@ body, #container-wrap { background:#e1e6e7; }
 	padding:0px 30px 0px 0px;
 }
 
-#item73926 {
+#item73993 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1122,13 +1121,13 @@ body, #container-wrap { background:#e1e6e7; }
 }
 
 #item72850 {
-	width:85px !important;
-	height:55px !important;
-	left:453px !important;
+	width:101px !important;
+	height:65px !important;
+	left:444px !important;
 	top:18px !important;
 }
 
-#item73903 {
+#item73969 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1316,9 +1315,9 @@ body, #container-wrap { background:#e1e6e7; }
 }
 
 #item72853 {
-	width:85px !important;
-	height:55px !important;
-	left:453px !important;
+	width:101px !important;
+	height:65px !important;
+	left:444px !important;
 	top:18px !important;
 }
 
@@ -1335,7 +1334,7 @@ body, #container-wrap { background:#e1e6e7; }
 	padding:10px 0px 0px 0px;
 }
 
-#item73880 {
+#item73946 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1368,7 +1367,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73857 {
+#item73923 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1407,7 +1406,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73834 {
+#item73900 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1452,7 +1451,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73811 {
+#item73877 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1491,7 +1490,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73788 {
+#item73854 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1524,7 +1523,7 @@ body, #container-wrap { background:#e1e6e7; }
 	top:80px !important;
 }
 
-#item73765 {
+#item73831 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1577,9 +1576,9 @@ body, #container-wrap { background:#e1e6e7; }
 }
 
 #item72863 {
-	width:85px !important;
-	height:55px !important;
-	left:453px !important;
+	width:101px !important;
+	height:65px !important;
+	left:444px !important;
 	top:18px !important;
 }
 
@@ -1596,7 +1595,7 @@ body, #container-wrap { background:#e1e6e7; }
 	padding:10px 30px 0px 0px;
 }
 
-#item73742 {
+#item73808 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1629,7 +1628,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73719 {
+#item73785 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1658,7 +1657,7 @@ body, #container-wrap { background:#e1e6e7; }
 
 #item57191 {
 	width:500px !important;
-	min-height:1628px !important;
+	min-height:1597px !important;
 	padding:0px 30px 0px 0px;
 }
 
@@ -1668,7 +1667,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73695 {
+#item73762 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1713,7 +1712,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73672 {
+#item73739 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1742,7 +1741,7 @@ body, #container-wrap { background:#e1e6e7; }
 
 #item57911 {
 	width:500px !important;
-	min-height:912px !important;
+	min-height:1225px !important;
 	padding:0px 30px 0px 0px;
 }
 
@@ -1752,7 +1751,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73648 {
+#item73715 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1797,7 +1796,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73625 {
+#item73692 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1836,7 +1835,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73602 {
+#item73668 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1881,7 +1880,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73579 {
+#item73645 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1920,7 +1919,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73556 {
+#item73622 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -1965,7 +1964,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73533 {
+#item73599 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2004,7 +2003,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73510 {
+#item73576 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2083,9 +2082,9 @@ body, #container-wrap { background:#e1e6e7; }
 }
 
 #item72866 {
-	width:85px !important;
-	height:55px !important;
-	left:453px !important;
+	width:101px !important;
+	height:65px !important;
+	left:444px !important;
 	top:18px !important;
 }
 
@@ -2102,7 +2101,7 @@ body, #container-wrap { background:#e1e6e7; }
 	padding:10px 0px 0px 0px;
 }
 
-#item73487 {
+#item73553 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2136,7 +2135,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73464 {
+#item73530 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2182,7 +2181,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73441 {
+#item73507 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2227,7 +2226,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73418 {
+#item73484 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2266,7 +2265,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73394 {
+#item73461 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2311,7 +2310,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73371 {
+#item73438 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2350,7 +2349,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73348 {
+#item73415 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2395,7 +2394,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73325 {
+#item73392 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2434,7 +2433,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73302 {
+#item73368 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2540,9 +2539,9 @@ body, #container-wrap { background:#e1e6e7; }
 }
 
 #item72870 {
-	width:85px !important;
-	height:55px !important;
-	left:453px !important;
+	width:101px !important;
+	height:65px !important;
+	left:444px !important;
 	top:18px !important;
 }
 
@@ -2559,7 +2558,7 @@ body, #container-wrap { background:#e1e6e7; }
 	padding:10px 0px 0px 0px;
 }
 
-#item73279 {
+#item73345 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2592,7 +2591,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73255 {
+#item73322 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2631,7 +2630,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73232 {
+#item73299 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2710,17 +2709,17 @@ body, #container-wrap { background:#e1e6e7; }
 }
 
 #item72875 {
-	width:85px !important;
-	height:55px !important;
-	left:453px !important;
+	width:101px !important;
+	height:65px !important;
+	left:444px !important;
 	top:18px !important;
 }
 
 #item63690 {
 	width:400px !important;
-	height:390px !important;
+	height:320px !important;
 	left:150px !important;
-	top:500px !important;
+	top:590px !important;
 }
 
 #item63691 {
@@ -2729,7 +2728,7 @@ body, #container-wrap { background:#e1e6e7; }
 	padding:10px 0px 0px 0px;
 }
 
-#item73209 {
+#item73276 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2757,7 +2756,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73186 {
+#item73253 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2803,7 +2802,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73163 {
+#item73230 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2842,7 +2841,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73140 {
+#item73207 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2903,7 +2902,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73117 {
+#item73184 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2942,7 +2941,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73093 {
+#item73160 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -2976,9 +2975,9 @@ body, #container-wrap { background:#e1e6e7; }
 }
 
 #item72921 {
-	width:85px !important;
-	height:55px !important;
-	left:453px !important;
+	width:101px !important;
+	height:65px !important;
+	left:444px !important;
 	top:18px !important;
 }
 
@@ -3052,9 +3051,9 @@ body, #container-wrap { background:#e1e6e7; }
 }
 
 #item72878 {
-	width:85px !important;
-	height:55px !important;
-	left:453px !important;
+	width:101px !important;
+	height:65px !important;
+	left:444px !important;
 	top:18px !important;
 }
 
@@ -3071,7 +3070,7 @@ body, #container-wrap { background:#e1e6e7; }
 	padding:10px 0px 0px 0px;
 }
 
-#item73070 {
+#item73137 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -3104,7 +3103,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73047 {
+#item73114 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -3143,7 +3142,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73024 {
+#item73090 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -3182,7 +3181,7 @@ body, #container-wrap { background:#e1e6e7; }
 	background:#cccccc;
 }
 
-#item73001 {
+#item73067 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -3215,7 +3214,7 @@ body, #container-wrap { background:#e1e6e7; }
 	padding:0px 30px 0px 0px;
 }
 
-#item72977 {
+#item73043 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -3224,7 +3223,7 @@ body, #container-wrap { background:#e1e6e7; }
 
 #item70621 {
 	width:510px !important;
-	height:361px !important;
+	height:385px !important;
 	left:50px !important;
 	top:210px !important;
 }
@@ -3293,26 +3292,26 @@ body, #container-wrap { background:#e1e6e7; }
 }
 
 #item72933 {
-	width:85px !important;
-	height:55px !important;
-	left:453px !important;
+	width:101px !important;
+	height:65px !important;
+	left:444px !important;
 	top:18px !important;
 }
 
 #item68427 {
 	width:400px !important;
-	height:390px !important;
+	height:360px !important;
 	left:150px !important;
-	top:520px !important;
+	top:540px !important;
 }
 
 #item68428 {
 	width:400px !important;
 	min-height:785px !important;
-	padding:10px 30px 0px 0px;
+	padding:0px 30px 0px 0px;
 }
 
-#item72954 {
+#item73020 {
 	width:180px !important;
 	left:210px !important;
 	top:978px !important;
@@ -3340,9 +3339,9 @@ body, #container-wrap { background:#e1e6e7; }
 }
 
 #item72936 {
-	width:85px !important;
-	height:55px !important;
-	left:453px !important;
+	width:101px !important;
+	height:65px !important;
+	left:444px !important;
 	top:18px !important;
 }
 
@@ -3369,6 +3368,7 @@ body, #container-wrap { background:#e1e6e7; }
 	left:450px !important;
 	top:80px !important;
 }
+
 
 h1.capa-titulo {
 	font-weight:bold;
